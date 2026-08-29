@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Authentication and private state
+private/
+cookies.txt
+*.cookies.txt
+*cookies*.json
+*cookies*.sqlite
+
+# Generated media, captions, and logs
+input_videos/
+input_media/
+output_text/
+output_text_*/
+logs/
+*.log
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.flv
+*.webm
+*.m4v
+*.srt
+
+# Local agent/task state
+.codex/
+.agents/
+!.agents/skills/

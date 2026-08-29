@@ -1,0 +1,7 @@
+interface:
+  display_name: "Douyin Caption Extractor"
+  short_description: "Extract authorized video subtitles into TXT and SRT"
+  default_prompt: "Use $douyin-caption-extractor to extract subtitles from this authorized video or Douyin link."
+
+policy:
+  allow_implicit_invocation: true

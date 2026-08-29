@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "douyin-caption-extractor"
+version = "0.1.0"
+description = "Extract OCR or ASR captions from local media and authorized Douyin links."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "zhuxinqiang"}]
+dependencies = [
+  "faster-whisper>=1.1.0,<2",
+  "yt-dlp>=2026.6.9",
+  "rapidocr-onnxruntime>=1.4.4,<2",
+  "httpx>=0.28,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7,<9"]
+directml = ["onnxruntime-directml>=1.24.4,<2"]
+
+[project.scripts]
+douyin-caption = "douyin_caption_extractor.cli:main"
+
+[tool.setuptools]
+packages = ["douyin_caption_extractor"]
